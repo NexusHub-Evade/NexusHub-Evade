@@ -68,12 +68,14 @@ ScreenGui.Parent = Player:WaitForChild("PlayerGui")
 
 local Button = Instance.new("TextButton")
 Button.Name = "AutoJumpButton"
-Button.Size = UDim2.fromOffset(120, 30)
-Button.Position = UDim2.new(0.5, -60, 0.15, 0)
+
+-- TAMANHO ATUALIZADO
+Button.Size = UDim2.fromOffset(180, 36)
+Button.Position = UDim2.new(0.5, -90, 0.15, 0)
 Button.BackgroundColor3 = Color3.fromRGB(70, 70, 70)
 Button.TextColor3 = Color3.fromRGB(255, 255, 255)
 Button.Text = "Auto Jump: OFF"
-Button.TextSize = 12
+Button.TextSize = 14
 Button.Font = Enum.Font.GothamBold
 Button.Active = true
 Button.Parent = ScreenGui
@@ -236,7 +238,6 @@ local function CreateTrail(Position)
     Attachment.Parent = Part
 
     local Fire = Instance.new("ParticleEmitter")
-
     Fire.Texture = "rbxasset://textures/particles/fire_main.dds"
     Fire.Color = ColorSequence.new(GetColor())
     Fire.LightEmission = 1
